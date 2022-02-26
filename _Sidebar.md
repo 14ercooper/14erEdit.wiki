@@ -11,3 +11,5 @@
 ### [Commands](./Commands)
 
 ### [Tutorials](./Tutorials)
+
+### [Installing](./Installing)
