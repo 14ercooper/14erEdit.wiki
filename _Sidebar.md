@@ -1,13 +1,13 @@
-[Home](./Home)
+## [Home](./Home)
 
-[Operators](./Operators)
+### [Operators](./Operators)
 
-[Macros](./Macros)
+### [Macros](./Macros)
 
-[Scripts](./Scripts)
+### [Scripts](./Scripts)
 
-[Special Block Names](./Special-Block-Names)
+### [Special Block Names](./Special-Block-Names)
 
-[Commands](./Commands)
+### [Commands](./Commands)
 
-[Tutorials](./Tutorials)
+### [Tutorials](./Tutorials)
